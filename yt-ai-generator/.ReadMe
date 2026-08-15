@@ -1,0 +1,29 @@
+Step 1: Install Required Tools
+You only need 2 main software installations on your computer:
+
+1. Python (The Runtime)
+Download Python 3.11+ from python.org.
+
+CRITICAL STEP during installation: Check the box that says "Add python.exe to PATH" before clicking Install Now.
+
+
+Step 1: Initialize the Environment
+# Create folder
+mkdir ai-video-engine && cd ai-video-engine
+
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install fastapi uvicorn requests ffmpeg-python python-dotenv
+
+
+Step 2: Configure API Keys
+Create a .env file in the folder and paste your keys:
+ELEVENLABS_API_KEY=your_key_here
+RUNWAY_API_KEY=your_key_here
+
+
+Step 3: Run the Server
+python main.py
